@@ -1,0 +1,64 @@
+body {
+    background-color: black;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+main {
+    display: flex;
+    background-color: black;
+    align-items: center;
+    animation: animate 15s infinite;
+    justify-content: center;
+    width: 15%;
+    margin: 48px 0 21px  0;
+    box-shadow: 0 0 0.5rem red;
+}
+
+main:hover {
+    transition: 0.3s;
+    background-color: rgb(43, 23, 39);
+}
+
+main,
+footer {
+    padding: 12px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+footer {
+    box-shadow: 0 0 0.5rem rgb(71, 39, 66);
+    background-color: rgb(15, 15, 15);
+}
+
+footer:hover {
+    background-color: rgb(59, 19, 19);
+    transition: 0.3s;
+}
+
+@keyframes animate {
+    0% {
+        border: 1px solid gray;
+    }
+
+    20% {
+        border: 1px solid blue;
+    }
+
+    50% {
+        border: 1px solid red;
+    }
+
+    70% {
+        border: 1px solid orangered;
+    }
+
+    100% {
+        border: 1px solid magenta;
+    }
+}
